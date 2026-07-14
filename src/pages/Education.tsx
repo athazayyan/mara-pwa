@@ -1,4 +1,4 @@
-import React from 'react';
+
 import contoh360 from '../assets/contoh360.png';
 
 export default function Education() {

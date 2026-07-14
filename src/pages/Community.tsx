@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 export default function Community() {
   const [activeFilter, setActiveFilter] = useState('all');
