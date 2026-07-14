@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MARA | Melindungi Ekosistem Laut</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "secondary": "#006a69",
+              "on-primary-fixed": "#001d33",
+              "surface-dim": "#e3d9c1",
+              "inverse-surface": "#35301f",
+              "on-secondary-fixed-variant": "#00504f",
+              "on-surface-variant": "#42474e",
+              "on-surface": "#201b0c",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              "secondary-fixed-dim": "#3bdbd9",
+              "on-tertiary": "#ffffff",
+              "outline": "#72777f",
+              "primary": "#002a48",
+              "primary-fixed-dim": "#9ccbfb",
+              "surface-container": "#f7edd4",
+              "surface-container-low": "#fdf3da",
+              "tertiary-fixed": "#bcf37f",
+              "on-tertiary-fixed-variant": "#2d5000",
+              "on-secondary-container": "#006e6d",
+              "surface-tint": "#31628d",
+              "secondary-fixed": "#62f8f6",
+              "inverse-on-surface": "#faf0d7",
+              "secondary-container": "#5ef5f3",
+              "on-secondary-fixed": "#00201f",
+              "tertiary": "#182e00",
+              "surface": "#fff8ef",
+              "error": "#ba1a1a",
+              "on-error": "#ffffff",
+              "tertiary-container": "#274600",
+              "inverse-primary": "#9ccbfb",
+              "on-primary-container": "#7faddc",
+              "on-background": "#201b0c",
+              "surface-container-highest": "#ece2c9",
+              "on-primary-fixed-variant": "#114a73",
+              "on-primary": "#ffffff",
+              "surface-bright": "#fff8ef",
+              "surface-container-high": "#f1e8cf",
+              "on-tertiary-fixed": "#0f2000",
+              "surface-variant": "#ece2c9",
+              "on-secondary": "#ffffff",
+              "on-tertiary-container": "#85b84c",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fff8ef",
+              "outline-variant": "#c2c7cf",
+              "primary-container": "#00416a",
+              "primary-fixed": "#cfe5ff",
+              "tertiary-fixed-dim": "#a1d666"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            "spacing": {
+              "xxl": "80px",
+              "lg": "24px",
+              "xs": "4px",
+              "margin-desktop": "64px",
+              "margin-mobile": "16px",
+              "unit": "4px",
+              "xl": "40px",
+              "gutter": "24px",
+              "sm": "8px",
+              "md": "16px"
+            },
+            "fontFamily": {
+              "body-md": ["Inter"],
+              "label-lg": ["Inter"],
+              "display-lg": ["Montserrat"],
+              "body-lg": ["Inter"],
+              "headline-md": ["Montserrat"],
+              "headline-lg-mobile": ["Montserrat"],
+              "headline-lg": ["Montserrat"],
+              "label-sm": ["Inter"]
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-panel {
+        background: rgba(255, 248, 239, 0.7);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(0, 42, 72, 0.1);
+      }
+    </style>
+  </head>
+  <body class="bg-background text-on-background font-body-md antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(255, 248, 239, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 42, 72, 0.1);
+  }
+}
